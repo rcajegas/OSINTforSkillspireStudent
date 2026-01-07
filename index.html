@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ShadowGuard Security – Incident Report</title>
+
+<style>
+    body {
+        background-color: #000;
+        color: #ff4444;
+        font-family: "Consolas", monospace;
+        padding: 20px;
+    }
+    .header {
+        text-align: center;
+        border-bottom: 2px solid red;
+        padding-bottom: 10px;
+        margin-bottom: 20px;
+    }
+    h1 {
+        font-size: 40px;
+        color: #ff0000;
+        text-shadow: 0 0 10px red;
+    }
+    .container {
+        background: rgba(20, 20, 20, 0.9);
+        padding: 20px;
+        border: 1px solid red;
+        border-radius: 10px;
+    }
+    .glow {
+        color: #ff0000;
+        text-shadow: 0 0 10px red;
+    }
+    .server-box {
+        margin-top: 20px;
+        padding: 15px;
+        background: black;
+        border: 1px dashed red;
+    }
+</style>
+
+<!-- HIDDEN FLAG / CREDENTIALS FOR OSINT TRAINING -->
+<!-- USERNAME: admin -->
+<!-- PASSWORD: Welcome1! -->
+
+<!-- EXTRA HIDDEN CLUE -->
+<!-- Security Engineer: Reyvem -->
+
+<!-- SERVER DATA FOR STUDENT INVESTIGATION -->
+<!-- Payment Gateway Server: PayFlow-Node01 -->
+<!-- Version: Ubuntu Server 20.04 LTS -->
+<!-- Type: Node.js API Server -->
+
+<!-- Web Server: WebCore-Front02 -->
+<!-- Version: Apache 2.4.56 -->
+<!-- Type: Public Web Application -->
+
+<!-- Database Server: DataVault-SQL09 -->
+<!-- Version: MySQL 8.0.22 -->
+<!-- Type: Encrypted Transaction Database -->
+
+</head>
+<body>
+
+<div class="header">
+    <h1>ShadowGuard Security</h1>
+    <p class="glow">— Compromise Incident Report —</p>
+</div>
+
+<div class="container">
+    <h2>⚠ SYSTEM BREACH DETECTED ⚠</h2>
+    <p>
+        ShadowGuard Security, a top-tier digital defense company, experienced a major compromise.
+        Their internal systems were infiltrated, and unauthorized access logs were discovered by
+        their Security Engineer, <span class="glow">Reyvem</span>.
+    </p>
+
+    <p>
+        The attacker exploited a misconfigured service on the payment API server. During analysis,
+        unusual outbound traffic spikes, corrupted logs, and unauthorized admin attempts were traced
+        to an external IP. Reyvem documented the findings internally—but it appears some metadata
+        remained visible in the raw page source.
+    </p>
+
+    <div class="server-box">
+        <h3>📌 Known Server Infrastructure</h3>
+        <p><strong>PayFlow-Node01</strong> – Ubuntu Server 20.04 LTS (Node.js Payment API)</p>
+        <p><strong>WebCore-Front02</strong> – Apache 2.4.56 (Public Website)</p>
+        <p><strong>DataVault-SQL09</strong> – MySQL 8.0.22 (Customer Transaction Database)</p>
+    </div>
+
+    <p>
+        Whoever infiltrated the environment left subtle traces.  
+        Expert OSINT students might uncover hidden artefacts…  
+        But ONLY if they know where to look.
+    </p>
+
+    <p class="glow"><strong>View Page Source… if you dare.</strong></p>
+</div>
+
+</body>
+</html>
